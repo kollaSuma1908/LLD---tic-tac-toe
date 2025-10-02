@@ -68,17 +68,6 @@ Play against another player or challenge a bot 🤖 in the terminal!
 * Option to play again after each game.
 
 ---
-
-## 🧠 Bot Logic
-
-The current bot randomly selects a valid move.
-You can improve it with logic like:
-
-* Blocking opponent’s winning move
-* Picking a winning move if available
-
----
-
 ## 📌 Example Board Layout
 
 ```
